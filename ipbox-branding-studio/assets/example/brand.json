@@ -1,0 +1,8 @@
+{"name":"Αλισάχνη","slug":"alisachni",
+"colors":{
+ "primary":{"name":"Βαθύ τηγάνι","hex":"#0E5A66","use":"Σήμα, τίτλοι, κουμπιά"},
+ "accent":{"name":"Ροζ αλυκής","hex":"#D45B4C","use":"Μικρές εμφάσεις, ποτέ μεγάλες επιφάνειες"},
+ "ink":{"name":"Βρεγμένη πέτρα","hex":"#14272C","use":"Κείμενα"},
+ "paper":{"name":"Αφρίνα","hex":"#F3F5F4","use":"Φόντο"},
+ "dark":{"name":"Νυχτερινή θάλασσα","hex":"#0B2F38","use":"Σκούρες επιφάνειες, συσκευασία","on":{"primary":"#9FD0D3","accent":"#F08A7A"}}},
+"fonts":{"heading":{"name":"Commissioner","weight":600,"sample":"Αλάτι που μαζεύεται με το χέρι"},"body":{"name":"Commissioner"}}}
